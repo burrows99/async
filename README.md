@@ -362,4 +362,4 @@ go test -race ./...
 
 ## License
 
-[MIT](LICENSE) © Raunak Burrows.
+[MITNC-1.0](LICENSE) © Raunak Burrows.
